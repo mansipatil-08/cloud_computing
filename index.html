@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ff7043;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .welcome {
+            color: white;
+        }
+
+        h1 {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 14px 30px;
+            border: none;
+            border-radius: 25px;
+            background-color: white;
+            color: #ff5722;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ffe0b2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="welcome">
+        <h1>🍴 Welcome to Foodie!</h1>
+        <p>Delicious food is waiting for you.</p>
+
+        <button onclick="showMessage()">Get Started</button>
+    </div>
+
+    <script>
+        function showMessage() {
+            alert("Welcome to Foodie! 🍕");
+        }
+    </script>
+
+</body>
+</html>
